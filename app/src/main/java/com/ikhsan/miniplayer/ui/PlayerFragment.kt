@@ -23,6 +23,8 @@ class PlayerFragment : Fragment() {
         seekBar = view.findViewById(R.id.seekBar)
 
         mediaPlayer = MediaPlayer.create(requireContext(), R.raw.music)
+        mediaPlayer.isLooping = true
+        
         handler = Handler()
 
         seekBar.max = mediaPlayer.duration
